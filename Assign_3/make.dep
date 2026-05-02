@@ -1,0 +1,5 @@
+balancer.o: balancer.cpp balancer.h
+lex.yy.o: lex.yy.cpp FlexLexer.h scanner.h
+testBalancer.o: testBalancer.cpp balancer.h unittest.h
+unittest.o: unittest.cpp unittest.h
+xmlcheck.o: xmlcheck.cpp balancer.h FlexLexer.h scanner.h

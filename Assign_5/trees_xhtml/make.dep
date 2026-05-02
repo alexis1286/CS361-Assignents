@@ -1,0 +1,12 @@
+extraction.o: extraction.cpp extraction.h node.h
+lex.yy.o: lex.yy.cpp FlexLexer.h scanner.h
+node.o: node.cpp node.h
+parseState.o: parseState.cpp parseState.h node.h
+parser.o: parser.cpp parser.h node.h parseState.h FlexLexer.h scanner.h
+testExtraction.o: testExtraction.cpp extraction.h node.h parser.h \
+ unittest.h
+testParseState.o: testParseState.cpp parseState.h node.h FlexLexer.h \
+ scanner.h unittest.h
+testParser.o: testParser.cpp parser.h node.h unittest.h
+unittest.o: unittest.cpp unittest.h
+xmlextract.o: xmlextract.cpp node.h parser.h extraction.h

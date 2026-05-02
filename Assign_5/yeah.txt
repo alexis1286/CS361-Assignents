@@ -1,0 +1,25 @@
+if (root != nullptr)
+	{
+		if (!root->isAnElement)
+			return nullptr;
+		else
+		{
+			cout << xpath << endl;
+			string test = "/" + root->label + "/";  //change var
+			if(test==xpath)
+				return root;
+			int s = root->children.size(); //change var
+			for (int i = 0; i < s; i++)
+			{
+				string comp = "/" + root->label + "/" + root->children[i]->label;  //change var
+				cout << i << ": " << comp << endl;
+				if(xpath==comp)
+				{
+					return root->children[i];
+				}
+			}
+			return nullptr;
+		}
+	}
+	else
+		return nullptr;
